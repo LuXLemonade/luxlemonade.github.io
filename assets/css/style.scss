@@ -1,6 +1,44 @@
 ---
 ---
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap");
 @import "{{ site.theme }}";
 
-/* your CSS here */
-body { background: #fdf6e3; }
+/* Page background and main text */
+body {
+  background: #fdf6e3;          /* cream background */
+  color: #444444;               /* dark grey text */
+  font-family: "Nunito", sans-serif;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #d9822b;               /* orange headings */
+  font-family: "Nunito", sans-serif;
+}
+
+/* Links */
+a {
+  color: #2b7fd9;               /* blue links */
+}
+a:hover {
+  color: #d9822b;               /* turns orange when you hover */
+  text-decoration: underline;
+}
+
+/* Tables (useful for hobby lists) */
+table {
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #e0d6b8;
+  padding: 6px 10px;
+}
+th {
+  background: #f3e9c8;
+}
+
+/* Images never overflow the page */
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}
