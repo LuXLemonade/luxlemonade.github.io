@@ -8,6 +8,7 @@ category: tournament
 ## The build I played
 
 Write about your deck or setup here.
+
 ![My decklist from Masters League Vietnam](/assets/images/2627_Masters_League_Vietnam_Palworld_1st_Place_List.jpg)
 
 ## Round by round
