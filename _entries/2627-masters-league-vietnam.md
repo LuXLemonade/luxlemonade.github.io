@@ -12,6 +12,7 @@ category: tournament
 
 ## Matchups
 ### DAY 1
+後攻 BG Aggro ⭕ 🎲
 
 ### DAY 2
 
