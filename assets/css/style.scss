@@ -3,6 +3,17 @@
 @import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap");
 @import "{{ site.theme }}";
 
+/* Colour palette: change a colour here to change it everywhere it's used */
+$orange: #d9822b;
+
+/* Colour names to use inside entries, e.g. <span class="gold">text</span> */
+.gold, .gold strong { color: $gold; }
+
+/* Colour names to use inside entries, e.g. <span class="gold">text</span> */
+.gold, .gold strong { color: $gold; }
+.orange, .orange strong { color: $orange; }
+.blue, .blue strong { color: $blue; }
+
 /* Page background and main text */
 body {
   background: #fdf6e3;          /* cream background */
