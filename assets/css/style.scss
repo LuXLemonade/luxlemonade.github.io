@@ -59,6 +59,13 @@ img {
   color: #d9822b;
 }
 .side-nav details ul { margin: 4px 0 0 10px; }
+.side-nav details.year {
+  margin: 4px 0 0.4rem 14px;   /* the 14px pushes the year to the right */
+}
+.side-nav details.year summary {
+  font-weight: 400;            /* normal weight, so categories stand out */
+  color: #444444;
+}
 
 /* On wide screens, let a long menu scroll inside the sidebar */
 @media (min-width: 961px) {
