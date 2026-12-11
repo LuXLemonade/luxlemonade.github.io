@@ -5,17 +5,16 @@ summary: Winning 26/27 Masters League Vietnam
 category: tournament
 ---
 
-## The build I played
-
-Write about your deck or setup here.
+## Tournament Date: 28 Nov 2026 - 29 Nov 2026
+# Result: CHAMPION
 
 ![My decklist from Masters League Vietnam](/assets/images/decklist/2627-Masters-League-Vietnam-Palworld-1st-Place-List.jpg)
 
-## Round by round
+## Matchups
+# DAY 1
 
-1. **Round 1:** what happened and what you thought
-2. **Round 2:** what happened
+# DAY 2
+
 
 ## My thoughts
 
-Anything you want to remember.
