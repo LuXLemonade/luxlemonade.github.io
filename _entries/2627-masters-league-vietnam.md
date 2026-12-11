@@ -1,9 +1,8 @@
 ---
 title: 26/27 Masters League Vietnam
-date: 2026-12-10
+date: 2026-11-28
 summary: Winning 26/27 Masters League Vietnam
 category: tournament
-tags: [masters-league, vietnam, palworld]
 ---
 
 ## The build I played
