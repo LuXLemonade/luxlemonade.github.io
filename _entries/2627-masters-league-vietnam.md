@@ -9,7 +9,7 @@ category: tournament
 
 Write about your deck or setup here.
 
-![My decklist from Masters League Vietnam](/assets/images/2627_Masters_League_Vietnam_Palworld_1st_Place_List.jpg)
+![My decklist from Masters League Vietnam](/assets/images/2627-Masters-League-Vietnam-Palworld-1st-Place-List.jpg)
 
 ## Round by round
 
