@@ -6,7 +6,7 @@ category: tournament
 ---
 
 ### Date: 28 Nov 2026 - 29 Nov 2026
-# Result: CHAMPION
+## <span style="color: #c9961a;">**Result: CHAMPION 🏆**</span>
 
 ![My decklist from Masters League Vietnam](/assets/images/decklist/2627-Masters-League-Vietnam-Palworld-1st-Place-List.jpg)
 
