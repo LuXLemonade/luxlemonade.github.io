@@ -1,8 +1,8 @@
 ---
 title: My first tournament report
 date: 2026-12-10
-updated: 2026-12-10
 summary: How my first tournament went
+category: tournament
 ---
 
 ## The build I played
