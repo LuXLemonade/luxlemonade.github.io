@@ -42,3 +42,34 @@ img {
   max-width: 100%;
   border-radius: 8px;
 }
+
+/* Sidebar menu */
+.side-nav { margin-top: 1.2rem; font-size: 0.9em; }
+.side-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.8rem;
+  position: static;   /* stops the theme moving lists around on tablets */
+}
+.side-nav li { margin: 4px 0; }
+.side-nav details { margin-bottom: 0.6rem; }
+.side-nav summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #d9822b;
+}
+.side-nav details ul { margin: 4px 0 0 10px; }
+
+/* On wide screens, let a long menu scroll inside the sidebar */
+@media (min-width: 961px) {
+  header { max-height: 100vh; overflow-y: auto; }
+}
+
+/* Older / Newer links under each entry */
+.pager {
+  margin-top: 2.5rem;
+  border-top: 1px solid #e0d6b8;
+  padding-top: 1rem;
+  overflow: hidden;
+}
+.pager .next { float: right; }
