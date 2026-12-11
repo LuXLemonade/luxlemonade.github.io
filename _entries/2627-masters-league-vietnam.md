@@ -38,5 +38,9 @@ Finals: BP Dragons
 先攻 ⭕\\
 先攻 ⭕\\
 
+## Detailed matchup breakdown
+#### Round 1: 後攻 BG Aggro ⭕ 🎲
+
+
 ## My thoughts
 
