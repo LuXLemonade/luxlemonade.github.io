@@ -1,8 +1,9 @@
 ---
-title: My first tournament report
+title: 26/27 Masters League Vietnam
 date: 2026-12-10
-summary: How my first tournament went
+summary: Winning 26/27 Masters League Vietnam
 category: tournament
+tags: [masters-league, vietnam, palworld]
 ---
 
 ## The build I played
