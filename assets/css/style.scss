@@ -4,15 +4,10 @@
 @import "{{ site.theme }}";
 
 /* Colour palette: change a colour here to change it everywhere it's used */
-$orange: #d9822b;
+$gold: #c9961a;
 
 /* Colour names to use inside entries, e.g. <span class="gold">text</span> */
 .gold, .gold strong { color: $gold; }
-
-/* Colour names to use inside entries, e.g. <span class="gold">text</span> */
-.gold, .gold strong { color: $gold; }
-.orange, .orange strong { color: $orange; }
-.blue, .blue strong { color: $blue; }
 
 /* Page background and main text */
 body {
