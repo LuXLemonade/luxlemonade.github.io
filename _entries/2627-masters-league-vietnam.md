@@ -10,7 +10,7 @@ tags: [masters-league, vietnam, palworld]
 
 Write about your deck or setup here.
 
-![My decklist from Masters League Vietnam](/assets/images//decklist/2627-Masters-League-Vietnam-Palworld-1st-Place-List.jpg)
+![My decklist from Masters League Vietnam](/assets/images/decklist/2627-Masters-League-Vietnam-Palworld-1st-Place-List.jpg)
 
 ## Round by round
 
