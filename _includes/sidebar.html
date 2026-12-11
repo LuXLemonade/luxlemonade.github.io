@@ -3,16 +3,32 @@
     <li><a href="{{ '/' | relative_url }}">Home</a></li>
   </ul>
 
+  {% assign page_year = page.date | date: "%Y" %}
   {% assign groups = site.entries | group_by: "category" | sort: "name" %}
   {% for group in groups %}
     <details {% if page.category and page.category == group.name %}open{% endif %}>
       <summary>{{ group.name | default: "other" | capitalize }}</summary>
-      <ul>
-        {% assign items = group.items | sort: "date" | reverse %}
-        {% for e in items %}
-          <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>
-        {% endfor %}
-      </ul>
+
+      {% assign items = group.items | sort: "date" | reverse %}
+      {% assign last_year = "" %}
+      {% for e in items %}
+        {% assign y = e.date | date: "%Y" %}
+        {% if y != last_year %}
+          {% if last_year != "" %}
+            </ul>
+          </details>
+          {% endif %}
+          <details class="year" {% if page.category == group.name and page_year == y %}open{% endif %}>
+            <summary>{{ y }}</summary>
+            <ul>
+          {% assign last_year = y %}
+        {% endif %}
+              <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>
+      {% endfor %}
+      {% if last_year != "" %}
+            </ul>
+          </details>
+      {% endif %}
     </details>
   {% endfor %}
 </nav>
