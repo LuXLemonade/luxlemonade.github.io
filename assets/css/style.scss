@@ -69,6 +69,10 @@ img {
 .side-nav details.year ul {
   margin: 4px 0 0 24px;        /* pushes the posts to the right, under the year */
 }
+.side-nav > details > summary {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+}
 
 /* On wide screens, let a long menu scroll inside the sidebar */
 @media (min-width: 961px) {
