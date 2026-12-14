@@ -93,3 +93,9 @@ img {
   overflow: hidden;
 }
 .pager .next { float: right; }
+
+/* Use more of a wide screen (phones and tablets are left alone) */
+@media (min-width: 961px) {
+  .wrapper { width: 1100px; }
+  section { width: 740px; }
+}
