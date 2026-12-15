@@ -1,0 +1,39 @@
+# The sidebar sections, in the order they appear.
+#
+# category: matches the "category:" line in an entry.
+# tree:     a section you organise yourself, with levels inside it.
+# slug:     lowercase, no spaces. It is used in an entry's music_path.
+# A section or item with no entries yet is shown as "soon".
+
+- name: Tournament
+  category: tournament
+
+- name: TCG Achievements
+  category: achievement
+
+- name: Music
+  category: music
+  tree:
+    - name: Gaming
+      slug: gaming
+      children:
+        - name: Genshin
+          slug: genshin
+          children:
+            - name: Mondstadt
+              slug: mondstadt
+            - name: Liyue
+              slug: liyue
+            - name: Inazuma
+              slug: inazuma
+            - name: Sumeru
+              slug: sumeru
+            - name: Fontaine
+              slug: fontaine
+            - name: Natlan
+              slug: natlan
+            - name: Snezhnaya 
+              slug: snezhnaya
+              
+    - name: Anime
+      slug: anime
