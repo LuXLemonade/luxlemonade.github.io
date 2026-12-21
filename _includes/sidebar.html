@@ -4,31 +4,59 @@
   </ul>
 
   {% assign page_year = page.date | date: "%Y" %}
-  {% assign groups = site.entries | group_by: "category" | sort: "name" %}
-  {% for group in groups %}
-    <details {% if page.category and page.category == group.name %}open{% endif %}>
-      <summary>{{ group.name | default: "other" | capitalize }}</summary>
+  {% assign known = "" %}
 
-      {% assign items = group.items | sort: "date" | reverse %}
-      {% assign last_year = "" %}
-      {% for e in items %}
-        {% assign y = e.date | date: "%Y" %}
-        {% if y != last_year %}
-          {% if last_year != "" %}
-            </ul>
-          </details>
+  {% for section in site.data.sections %}
+    {% assign known = known | append: "|" | append: section.category | append: "|" %}
+    {% assign sec_entries = site.entries | where: "category", section.category %}
+
+    {% if sec_entries.size == 0 %}
+      <div class="soon top">{{ section.name }} · soon</div>
+
+    {% elsif section.tree %}
+      <details {% if page.category == section.category %}open{% endif %}>
+        <summary>{{ section.name }}</summary>
+        {% include music-node.html nodes=section.tree prefix="" %}
+      </details>
+
+    {% else %}
+      <details {% if page.category == section.category %}open{% endif %}>
+        <summary>{{ section.name }}</summary>
+        {% assign items = sec_entries | sort: "date" | reverse %}
+        {% assign last_year = "" %}
+        {% for e in items %}
+          {% assign y = e.date | date: "%Y" %}
+          {% if y != last_year %}
+            {% if last_year != "" %}
+              </ul>
+            </details>
+            {% endif %}
+            <details class="year" {% if page.category == section.category and page_year == y %}open{% endif %}>
+              <summary>{{ y }}</summary>
+              <ul>
+            {% assign last_year = y %}
           {% endif %}
-          <details class="year" {% if page.category == group.name and page_year == y %}open{% endif %}>
-            <summary>{{ y }}</summary>
-            <ul>
-          {% assign last_year = y %}
+                <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>
+        {% endfor %}
+        {% if last_year != "" %}
+              </ul>
+            </details>
         {% endif %}
-              <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>
-      {% endfor %}
-      {% if last_year != "" %}
-            </ul>
-          </details>
-      {% endif %}
-    </details>
+      </details>
+    {% endif %}
   {% endfor %}
+
+  {% assign other = "" | split: "" %}
+  {% for e in site.entries %}
+    {% assign key = "|" | append: e.category | append: "|" %}
+    {% unless known contains key %}{% assign other = other | push: e %}{% endunless %}
+  {% endfor %}
+  {% if other.size > 0 %}
+    <details>
+      <summary>Other</summary>
+      <ul>
+        {% for e in other %}<li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>{% endfor %}
+      </ul>
+    </details>
+  {% endif %}
 </nav>
