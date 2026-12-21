@@ -35,5 +35,8 @@
             - name: Snezhnaya
               slug: snezhnaya
               
-    - name: Anime
-      slug: anime
+    - name: J-Pop
+      slug: j-pop
+      children:
+       - name: Yoasobi
+         slug: yoasobi
