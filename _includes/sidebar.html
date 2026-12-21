@@ -10,7 +10,7 @@
     {% assign known = known | append: "|" | append: section.category | append: "|" %}
     {% assign sec_entries = site.entries | where: "category", section.category %}
 
-    {% if sec_entries.size == 0 % and section.tree == nil %}
+    {% if sec_entries.size == 0 and section.tree == nil %}
       <div class="soon top">{{ section.name }} · soon</div>
 
     {% elsif section.tree %}
