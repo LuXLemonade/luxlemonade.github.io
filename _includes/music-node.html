@@ -1,0 +1,33 @@
+{% for node in include.nodes %}
+  {% assign path = include.prefix | append: node.slug %}
+  {% assign q = path | append: "/" %}
+  {% assign qn = q | size %}
+  {% assign exact = site.entries | where: "music_path", path | sort: "date" | reverse %}
+  {% assign below = 0 %}
+  {% for e in site.entries %}
+    {% if e.music_path %}
+      {% assign p = e.music_path | append: "/" %}
+      {% assign head = p | slice: 0, qn %}
+      {% if head == q %}{% assign below = below | plus: 1 %}{% endif %}
+    {% endif %}
+  {% endfor %}
+  {% assign cur = page.music_path | append: "/" %}
+  {% assign curhead = cur | slice: 0, qn %}
+  {% if below == 0 %}
+    <div class="soon">{{ node.name }} · soon</div>
+  {% else %}
+    <details class="tree" {% if curhead == q %}open{% endif %}>
+      <summary>{{ node.name }}</summary>
+      {% if exact.size > 0 %}
+      <ul>
+        {% for e in exact %}
+        <li><a href="{{ e.url | relative_url }}">{{ e.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% if node.children %}
+        {% include music-node.html nodes=node.children prefix=q %}
+      {% endif %}
+    </details>
+  {% endif %}
+{% endfor %}
