@@ -13,7 +13,7 @@
   {% endfor %}
   {% assign cur = page.music_path | append: "/" %}
   {% assign curhead = cur | slice: 0, qn %}
-  {% if below == 0 %}
+  {% if below == 0 % and node.children == nil %}
     <div class="soon">{{ node.name }} · soon</div>
   {% else %}
     <details class="tree" {% if curhead == q %}open{% endif %}>
