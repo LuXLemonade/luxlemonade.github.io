@@ -40,3 +40,5 @@
       children:
        - name: Yoasobi
          slug: yoasobi
+       - name: Kenshi Yonezu
+         slug: kenshi_yonezu
