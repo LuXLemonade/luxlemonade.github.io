@@ -38,7 +38,10 @@
     - name: J-Pop
       slug: j-pop
       children:
-       - name: Yoasobi
-         slug: yoasobi
-       - name: Kenshi Yonezu
-         slug: kenshi_yonezu
+        - name: Yoasobi
+          slug: yoasobi
+          children:
+            - name: 咲き誇れ ・ The Bloom
+              slug: the_bloom
+            - name: Kenshi Yonezu
+              slug: kenshi_yonezu
