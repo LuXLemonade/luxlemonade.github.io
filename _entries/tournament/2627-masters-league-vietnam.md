@@ -118,7 +118,7 @@ This was my Round 3 opponent. There were almost no Chillet flips from my opponen
 Game 2: 先攻 ⭕️\\
 This game came to the wire as I was at 1 life, anytime my opponent chains 3-Pengullet
 attacks on me I would likely lose.
-However, I was lucky to damage 2 of those on. 2 strike hit to life.
+However, I was lucky to damage 2 of those on with 2 strike hit to their life.
 Eventually won after grinding.
 
 ## My thoughts
