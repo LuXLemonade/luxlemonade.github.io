@@ -42,9 +42,9 @@
         - name: Yoasobi
           slug: yoasobi
           children:
-            - name: 咲き誇れ ・ The Bloom
+            - name: The Bloom・咲き誇れ
               slug: yoasobi_the_bloom
-            - name: あの夢をなぞって ・ Tracing that Dream
+            - name: Tracing that Dream・あの夢をなぞって 
               slug: yoasobi_tracing_that_dream
         - name: Kenshi Yonezu
           slug: kenshi_yonezu
