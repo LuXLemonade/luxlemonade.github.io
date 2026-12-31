@@ -51,3 +51,8 @@
           children:
             - name: Karasu・烏
             - slug: kenshi_karasu
+    - name: Studio Ghibli
+      slug: studio_ghibli
+      children:
+        - name: My Neighbour Totoro・となりのトトロ
+        - slug: my_neighbour_totoro
