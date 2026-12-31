@@ -37,6 +37,7 @@
               
     - name: J-Pop
       slug: j-pop
+      sort: alpha
       children:
         - name: Yoasobi
           slug: yoasobi
