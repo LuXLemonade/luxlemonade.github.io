@@ -48,3 +48,6 @@
               slug: yoasobi_tracing_that_dream
         - name: Kenshi Yonezu
           slug: kenshi_yonezu
+          children:
+            - name: Karasu・烏
+            - slug: kenshi_karasu
