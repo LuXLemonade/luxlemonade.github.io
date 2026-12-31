@@ -1,8 +1,17 @@
-{% for node in include.nodes %}
+{% assign nodes_list = include.nodes %}
+{% if include.sortmode == "alpha" %}
+  {% assign nodes_list = include.nodes | sort_natural: "name" %}
+{% endif %}
+{% for node in nodes_list %}
   {% assign path = include.prefix | append: node.slug %}
   {% assign q = path | append: "/" %}
   {% assign qn = q | size %}
-  {% assign exact = site.entries | where: "music_path", path | sort: "date" | reverse %}
+  {% assign node_sort = node.sort | default: include.sortmode %}
+  {% if node_sort == "alpha" %}
+    {% assign exact = site.entries | where: "music_path", path | sort_natural: "title" %}
+  {% else %}
+    {% assign exact = site.entries | where: "music_path", path | sort: "date" | reverse %}
+  {% endif %}
   {% assign below = 0 %}
   {% for e in site.entries %}
     {% if e.music_path %}
@@ -26,7 +35,7 @@
       </ul>
       {% endif %}
       {% if node.children %}
-        {% include music-node.html nodes=node.children prefix=q %}
+        {% include music-node.html nodes=node.children prefix=q sortmode=node_sort %}
       {% endif %}
     </details>
   {% endif %}
